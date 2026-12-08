@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         with:
           enable-cache: true
           python-version: ${{ matrix.python }}
@@ -86,7 +86,7 @@ jobs:
 
           echo "skip=false" >> "${GITHUB_OUTPUT}"
 
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
         if: steps.notebooks.outputs.skip != 'true'
         with:
           enable-cache: true
